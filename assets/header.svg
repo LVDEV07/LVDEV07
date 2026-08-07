@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220" role="img" aria-label="Lucas, dev Java e Python">
+<defs>
+<linearGradient id="bgB" x1="0" y1="0" x2="1" y2="0.4">
+<stop offset="0" stop-color="#0A1A5C"></stop>
+<stop offset="1" stop-color="#050D2E"></stop>
+</linearGradient>
+</defs>
+<rect width="1200" height="220" fill="url(#bgB)"></rect>
+<text x="1150" y="150" text-anchor="end" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="260" fill="none" stroke="#16307A" stroke-width="2" opacity="0.45">07</text>
+<polyline points="760,175 830,150 880,165 940,110 1010,140 1080,95 1150,120" fill="none" stroke="#FFC906" stroke-width="2" opacity="0.3"></polyline>
+<circle cx="1150" cy="120" r="4" fill="#FFC906" opacity="0.5"></circle>
+<rect x="68" y="150" width="3" height="40" fill="#B10000"></rect>
+<text x="90" y="108" font-family="Arial Black, Helvetica, sans-serif" font-weight="800" font-size="58" letter-spacing="0.5" fill="#FFC906">Lucas · @LVDEV07</text>
+<text x="90" y="176" font-family="Helvetica, Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="0.5" fill="#FFFFFF" opacity="0.85">Dev Java &amp; Python  ·  Codando em alta velocidade</text>
+<line x1="90" y1="122" x2="560" y2="122" stroke="#FFC906" stroke-width="1.5" stroke-dasharray="18 10" opacity="0.4"></line>
+</svg>
