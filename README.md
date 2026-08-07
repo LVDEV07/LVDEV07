@@ -24,10 +24,9 @@ public class Lucas {
 }
 ```
 
-- 🎓 Estudando **Desenvolvimento de Sistemas** na UNIP
+- 🎓 Estudando **Sistemas de Informação** na IMPACTA
 - ⚙️ Curto trabalhar com **arquitetura orientada a objetos** e regras de negócio bem definidas
 - 🤖 Já construí automações reais com **Python + Selenium**, sem depender só de projetos acadêmicos
-- 🏆 Achievement **Pull Shark** desbloqueado no GitHub
 - 🔧 Sempre ajustando o "setup" — buscando código mais limpo e rápido a cada volta
 
 <br>
@@ -51,23 +50,6 @@ public class Lucas {
   <img src="https://img.shields.io/badge/Git-E10600?style=for-the-badge&logo=git&logoColor=FFC906" />
   <img src="https://img.shields.io/badge/GitHub-0A1A5C?style=for-the-badge&logo=github&logoColor=FFC906" />
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-E10600?style=for-the-badge&logo=intellijidea&logoColor=FFC906" />
-</p>
-
-<br>
-
-## 🏆 Telemetria de Corrida
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LVDEV07&show_icons=true&hide_border=true&bg_color=0A1A5C&title_color=FFC906&icon_color=E10600&text_color=FFFFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LVDEV07&layout=compact&hide_border=true&bg_color=0A1A5C&title_color=FFC906&text_color=FFFFFF" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LVDEV07&hide_border=true&background=0A1A5C&ring=E10600&fire=FFC906&currStreakLabel=FFC906&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LVDEV07&hide_border=true&bg_color=0A1A5C&color=FFC906&line=E10600&point=FFFFFF&area=true&area_color=E10600&title_color=FFC906" width="95%"/>
 </p>
 
 <br>
