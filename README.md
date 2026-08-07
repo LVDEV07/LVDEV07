@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%"/>
+<img src="header.svg" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=2800&pause=900&color=FFC906&center=true&vCenter=true&width=560&lines=%F0%9F%9F%A5%F0%9F%9F%A5%F0%9F%9F%A5+Lights+out+and+away+we+go!;git+commit+-m+%22pit+stop+conclu%C3%ADdo%22;Buscando+a+volta+mais+r%C3%A1pida+no+c%C3%B3digo+%F0%9F%8F%86;Sem+DNF%3A+sempre+terminando+o+que+come%C3%A7o+%F0%9F%8F%81" />
 
@@ -61,4 +61,4 @@ public class Lucas {
   <a href="https://www.linkedin.com/in/lvdev/"><img src="https://img.shields.io/badge/LinkedIn-E10600?style=for-the-badge&logo=linkedin&logoColor=FFC906" /></a>
 </p>
 
-<img src="assets/footer.svg" width="100%"/>
+<img src="footer.svg" width="100%"/>
