@@ -24,7 +24,7 @@ public class Lucas {
 }
 ```
 
-- 🎓 Estudando **Desenvolvimento de Sistemas** na UNIP
+- 🎓 Estudando **Sistemas de Informação** na Impacta
 - ⚙️ Curto trabalhar com **arquitetura orientada a objetos** e regras de negócio bem definidas
 - 🤖 Já construí automações reais com **Python + Selenium**, sem depender só de projetos acadêmicos
 - 🔧 Sempre ajustando o "setup" — buscando código mais limpo e rápido a cada volta
